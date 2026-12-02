@@ -48,3 +48,13 @@ I value rigorous scientific reasoning, reproducible computational methods, trans
 - [ORCID](https://orcid.org/0009-0001-3270-6513)
 - [ResearchGate](https://www.researchgate.net/profile/Okezie-Chukwuemeka)
 - [GitHub](https://github.com/sampchuks)
+
+## Computational Physics Projects
+
+### Project 01: Projectile Motion Simulation and Numerical Convergence Analysis
+
+A Python-based computational physics project combining analytical mechanics, numerical integration using the forward Euler method, trajectory visualization, error analysis, and convergence testing.
+
+- **Notebook:** [View Jupyter Notebook](01_projectile_motion.ipynb)
+- **Documentation:** [Read Project Documentation](01_projectile_motion_README.md)
+- **Technologies:** Python, NumPy, Pandas, Matplotlib, Google Colab
